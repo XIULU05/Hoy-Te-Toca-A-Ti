@@ -1,0 +1,79 @@
+[
+  {
+    "id": 1,
+    "lugar": "Entrada",
+    "titulo": "El comienzo",
+    "ink": "#9a5921",
+    "text": "#521d12",
+    "back": "#152952",
+    "wax": "#ac3c22",
+    "reverso": "arte/reverso-01.png",
+    "papel": "arte/papel-01.svg"
+  },
+  {
+    "id": 2,
+    "lugar": "Puente",
+    "titulo": "Nuevos caminos",
+    "ink": "#476897",
+    "text": "#19365b",
+    "back": "#193a79",
+    "wax": "#456fc0",
+    "reverso": "arte/reverso-02.png",
+    "papel": "arte/papel-02.svg"
+  },
+  {
+    "id": 3,
+    "lugar": "Chocolatería",
+    "titulo": "Incluso cansada",
+    "ink": "#a04b2e",
+    "text": "#532211",
+    "back": "#632527",
+    "wax": "#942422",
+    "reverso": "arte/reverso-03.png",
+    "papel": "arte/papel-03.svg"
+  },
+  {
+    "id": 4,
+    "lugar": "Bosque",
+    "titulo": "Lo que nadie ve",
+    "ink": "#79538e",
+    "text": "#45215d",
+    "back": "#3c2257",
+    "wax": "#76529f",
+    "reverso": "arte/reverso-04.png",
+    "papel": "arte/papel-04.svg"
+  },
+  {
+    "id": 5,
+    "lugar": "Banco junto al río",
+    "titulo": "Un asiento para dos",
+    "ink": "#447557",
+    "text": "#183f31",
+    "back": "#163c33",
+    "wax": "#366b54",
+    "reverso": "arte/reverso-05.png",
+    "papel": "arte/papel-05.svg"
+  },
+  {
+    "id": 6,
+    "lugar": "Árbol de la plaza",
+    "titulo": "¿Y a ti quién te escucha?",
+    "ink": "#b55667",
+    "text": "#612137",
+    "back": "#6d2342",
+    "wax": "#b93a57",
+    "reverso": "arte/reverso-06.png",
+    "papel": "arte/papel-06.svg"
+  },
+  {
+    "id": 7,
+    "lugar": "Encuentro con Robert",
+    "titulo": "Para ti, Vayholine",
+    "ink": "#bc8124",
+    "text": "#562912",
+    "back": "#37243e",
+    "wax": "#9c1b35",
+    "reverso": "arte/reverso-07.png",
+    "papel": "arte/papel-07.svg"
+  }
+]

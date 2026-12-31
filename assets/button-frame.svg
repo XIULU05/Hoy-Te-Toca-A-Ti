@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="64" viewBox="0 0 300 64" preserveAspectRatio="none" shape-rendering="crispEdges">
+  <defs><linearGradient id="night" x2="0" y2="1"><stop stop-color="#202346"/><stop offset="1" stop-color="#10132e"/></linearGradient></defs>
+  <path d="M10 1H290V4H294V8H298V56H294V60H290V63H10V60H6V56H2V8H6V4H10Z" fill="#12142d" stroke="#171629" stroke-width="3"/>
+  <path d="M11 2H289V5H293V9H297V55H293V59H289V62H11V59H7V55H3V9H7V5H11Z" fill="#a97024"/>
+  <path d="M12 3H288V6H292V10H296V54H292V58H288V61H12V58H8V54H4V10H8V6H12Z" fill="#ffdd61"/>
+  <path d="M13 5H287V8H290V12H294V52H290V56H287V59H13V56H10V52H6V12H10V8H13Z" fill="#13162f"/>
+  <path d="M15 7H285V10H288V14H292V50H288V54H285V57H15V54H12V50H8V14H12V10H15Z" fill="url(#night)" stroke="#c09139" stroke-width="1"/>
+  <path d="M17 10H283M17 54H283" stroke="#e3bb5638" stroke-width="1"/>
+</svg>

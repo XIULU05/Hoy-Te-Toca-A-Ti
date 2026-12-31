@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#111638" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="description" content="Para ti, que siempre escuchas. Un pequeño lugar para descansar bajo las estrellas." />
+    <title>Hoy te toca a ti</title>
+    <link rel="icon" type="image/svg+xml" href="./assets/paper-plane.svg" />
+    <link rel="preload" href="./assets/villa/ampliacion/portada.webp" as="image" fetchpriority="high" />
+    <link rel="stylesheet" href="./src/styles.css" />
+    <link rel="stylesheet" href="./src/villa/villa.css" />
+    <link rel="stylesheet" href="./assets/villa/cierre/album.css" />
+    <script type="module" src="./src/main.js"></script>
+  </head>
+  <body>
+    <main class="game" id="game" aria-label="Hoy te toca a ti. Una noche de invierno en la base aérea.">
+      <div class="stage" id="stage" data-state="loading">
+        <div class="paisaje"><img src="./assets/villa/ampliacion/portada.webp" alt="" fetchpriority="high" draggable="false"><i></i></div>
+        <canvas id="snow" aria-hidden="true"></canvas>
+        <header class="bienvenida" id="intro">
+          <div aria-hidden="true">✧　✦　✧</div>
+          <h1>Hoy te toca <em>a ti</em></h1>
+          <p>Para ti, que siempre escuchas.</p>
+          <button id="start-button" type="button" disabled><span>Empezar</span></button>
+        </header>
+        <section class="welcome" id="welcome" aria-labelledby="welcome-title" hidden inert>
+          <div class="welcome-letter">
+            <span class="letter-star" aria-hidden="true">✦</span>
+            <h2 id="welcome-title" tabindex="-1">Este momento es para ti.</h2>
+            <p>Por todo lo que has recorrido.<br />Por cada luz que enciendes.<br />Hoy puedes respirar y descansar.</p>
+            <button class="return-button" id="return-button" type="button">Volver al cielo</button>
+          </div>
+        </section>
+        <p class="sr-only" id="scene-status" role="status" aria-live="polite">Preparando tu cielo…</p>
+        <div class="loading-screen" id="loading-screen" aria-hidden="true"><span class="loading-star">✦</span></div>
+      </div>
+    </main>
+    <noscript>Activa JavaScript para ver la nieve y encender tu avión de papel.</noscript>
+  </body>
+</html>
